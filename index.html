@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151714">
+  <meta name="description" content="Analog and mixed-signal IC design portfolio of Alay Singh Negi, featuring CMOS circuit projects and semiconductor device characterization.">
+  <title>Alay Singh Negi | Analog Design</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span class="monogram" aria-hidden="true">AN</span><span>Alay Singh Negi</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Projects</a>
+        <a href="#clubs">Clubs</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="intro">
+      <div class="intro">
+        <h1 id="intro">Analog <em>design.</em></h1>
+        <p class="lead">I’m Alay Singh Negi, an electronics and communication engineering undergraduate. I design and simulate analog CMOS circuits, including data converters, amplifiers, and sampling circuits. I’m interested in high-speed mixed-signal systems.</p>
+      </div>
+      <a class="hero-next" href="#education" aria-label="Go to Education"><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="wrap split divided" id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div class="entries">
+        <article class="entry">
+          <p class="eyebrow">2023–2027 · Expected June 2027</p>
+          <h3>University School of Information, Communication &amp; Technology (USICT)</h3>
+          <p class="venue">B.Tech in Electronics &amp; Communication Engineering · GGSIPU, Delhi</p>
+          <h4>Relevant Coursework</h4>
+          <ul class="coursework">
+            <li>Engineering Mathematics I and II</li>
+            <li>Probability and Statistics</li>
+            <li>Analog Electronics I and II</li>
+            <li>Microelectronics and VLSI Design</li>
+            <li>Digital Electronics</li>
+            <li>Signals and Systems</li>
+            <li>Digital Signal Processing</li>
+            <li>Control Systems</li>
+            <li>Analog Communication</li>
+            <li>Digital Communication</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <p class="eyebrow">Jul 2020–Jun 2022</p>
+          <h3>Delhi Public School, Vasant Kunj</h3>
+          <p>Class XII · Physics, Chemistry, Mathematics, and Computer Science · 85%</p>
+        </article>
+        <article class="entry">
+          <p class="eyebrow">Mar 2008–Mar 2020</p>
+          <h3>Delhi Public School, Gurgaon</h3>
+          <p>Class X · CBSE · 94%</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience wrap split divided" id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <div class="entries">
+        <article class="entry">
+          <p class="eyebrow">Jul 2026 · Mohali, Punjab · On-site</p>
+          <h3>Semi-Conductor Laboratory</h3>
+          <p class="role">Summer Intern, Process Integration</p>
+          <p>Performed wafer-level I–V characterization of PN junction diodes and a 3.3 V high-voltage NMOS on SCL’s 180 nm CMOS-compatible line. Built a Silvaco ATHENA and ATLAS workflow and compared diode simulation results with wafer measurements.</p>
+        </article>
+        <article class="entry">
+          <p class="eyebrow">Jun–Aug 2025 · Dwarka, Delhi · On-site</p>
+          <h3>All India Council for Technical Education (AICTE)</h3>
+          <p class="role">Project Intern, Embedded Systems</p>
+          <p>Developed encoder-based PID feedback for position and heading on the <a href="#omniserve">OmniServe robot</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="research" id="research" aria-labelledby="research-heading">
+      <div class="wrap split">
+        <h2 id="research-heading">Research</h2>
+        <div class="entries">
+          <article class="entry" id="sar-adc-research">
+            <p class="eyebrow">First author · Manuscript submitted</p>
+            <h3>800 mV 10 MS/s 10-bit SAR ADC with Dummy TG Stacking and Bulk-Biased Preamp (GPDK045)</h3>
+            <p class="venue">Journal of Semiconductors (IOP)</p>
+            <p>This 10-bit, 10 MS/s SAR ADC runs on an 800 mV supply. It uses an op-amp-based sample-and-hold circuit with dummy transistor gate stacking and a bulk-biased differential preamplifier to drive the comparison stage.</p>
+          </article>
+          <article class="entry">
+            <p class="eyebrow">First author · Manuscript under review</p>
+            <h3>High Performance Self-Biased Asymmetric Cascode Current Mirror (GPDK090)</h3>
+            <p class="venue">Computers and Electrical Engineering</p>
+            <p>An FVF-based cascode current mirror that uses asymmetric device sizing to pursue higher bandwidth and output impedance at low power.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <div class="wrap">
+        <h2 id="work-heading">Projects</h2>
+        <div class="projects">
+          <details class="project">
+            <summary><h3>Sample-and-hold circuit</h3></summary>
+            <div class="project-content">
+              <p class="eyebrow">GPDK045 · Cadence Virtuoso / Spectre</p>
+              <p>Built a 0.8 V sampling circuit around a custom three-stage folded-cascode op-amp and a flipped-voltage-follower current mirror.</p>
+              <dl class="metrics"><div><dt>Op-amp gain</dt><dd>74 dB</dd></div><div><dt>Op-amp GBW</dt><dd>49.7 MHz</dd></div></dl>
+              <p>The op-amp achieved a 60.96° phase margin and simulated settling below 15 ns on the rising edge and 10 ns on the falling edge. The bias mirror achieved 11.19 MΩ output impedance and 30 MHz bandwidth.</p>
+            </div>
+          </details>
+          <details class="project">
+            <summary><h3>Two-stage CMOS op-amp</h3></summary>
+            <div class="project-content">
+              <p class="eyebrow">GPDK090 · Cadence Virtuoso / Spectre</p>
+              <p>Two Stage CMOS Op-Amp simulation and analysis in Cadence Virtuoso IC 6.1.7 , this is a basic operational amplifier with a basic differential amplifier , a CMOS output stage , a basic current mirror and Miler Compensation . The Op-Amp meets the following specifications : ICMR(+) = 1.6 V ICMR(-) = 800 mV Bias Current Ibias = 30 μA Gain Bandwidth Product = 32.145 M Hz Gain = 70.7749 dB = 3457.36 Phase Margin = 46.9 ° DC Power = 193.361 μW Unity Gain Frequency = 35.1013 M Hz a Input Offset Voltage = 34.01μV</p>
+              <p>The Op-Amp was built using mosfets from GPDK090 (90nm PDK) and basic analog devices from basic and analogLib . The length chosen L = 500nm The width of the mos devices were then calculated by hand and modified by intuition to prioritise gain and meet a minimum of 45 Degree phase margin .</p>
+              <p>Github Repo : <a href="https://github.com/Alay-S-N/Two-Stage-CMOS-Op-Amp-GPDK90-">https://github.com/Alay-S-N/Two-Stage-CMOS-Op-Amp-GPDK90-</a></p>
+            </div>
+          </details>
+          <details class="project" id="embedded-projects">
+            <summary><h3>SonicBeam Personalized Audio</h3></summary>
+            <div class="project-content">
+              <p class="eyebrow">Jul–Aug 2025</p>
+              <p>SonicBeam is an assistive guidance system designed to revolutionize accessibility in large retail environments. The solution delivers targeted, directional audio messages to individuals, enabling a seamless and private interaction without disturbing others nearby.<br>
+The system enhances store experiences for visually impaired individuals and non-native speakers, offering real-time, location-based assistance with minimal noise pollution. It emphasizes inclusivity, privacy, and user-centric design, bridging the gap between technology and accessibility.<br>
+Currently in its prototype phase, SonicBeam demonstrates promising real-world application potential in smart retail, public infrastructure, and interactive environments. This project reflects our belief in building empathetic, intelligent systems for a more inclusive future. Proudly built with a team of passionate minds committed to human-centered innovation.</p>
+            </div>
+          </details>
+          <details class="project" id="omniserve">
+            <summary><h3>OmniServe</h3></summary>
+            <div class="project-content">
+              <p class="eyebrow">Jun–Aug 2025</p>
+              <p>Developed a Wi-Fi-controlled omni-directional mobile robot using the Raspberry Pi Pico W. The bot features four independently driven mecanum wheels, enabling precise movement in all directions including forward, backward, sideways, diagonals, and rotation-in-place. Integrated quadrature encoders on all motors provide real-time feedback for accurate PID-based motion control and distance tracking. A web-based dashboard enables live telemetry monitoring, joystick-based control, speed tuning, and status feedback. The system accepts angle and distance inputs to execute directional movement with centimeter-level accuracy. Additionally, a robotic arm has been mounted on the bot to perform basic pick-and-place operations, making the system capable of object manipulation. The robot has been tested in real-world conditions with chassis weight and onboard electronics in place. This solution is well-suited for warehouse automation and can be expanded for applications in logistics, material handling, and industrial robotics.</p>
+            </div>
+          </details>
+          <details class="project">
+            <summary><h3>Seizure Detector Prototype</h3></summary>
+            <div class="project-content">
+              <p class="eyebrow">Mar–Apr 2025</p>
+              <p>Detects seizure like symptoms including repeated jerking motions and sudden drop in 3 Dimensional coordinates ,measured by gyro sensor ADXL345 ,  then alerts the responsible authorities through Telegram messaging alerts .<br>
+Components used : WEMOS D1 Mini (ESP-8266EX) , Telegram Free Messaging Bot , ADXL345 Gyro Sensor .</p>
+              <p>A simple prototype created to increase the chances of survival during an uncertain Epilepsy seizure by immediate alerting and requesting for emergency aid as soon as possible .Approximately 50 million people worldwide are estimated to have epilepsy, according to the World Health Organization (WHO). The risk of premature death in people with epilepsy is up to three times higher than in the general population. While the exact percentage of deaths attributed to epilepsy varies, it is estimated that 125,000 deaths occur annually due to epilepsy . SUDEP is the sudden, unexpected death of someone with epilepsy where no other cause of death is found. Factors like poorly controlled seizures, especially tonic-clonic seizures, and the presence of other medical conditions can increase the risk of SUDEP .Effective seizure management, including medication adherence and regular monitoring, is crucial in reducing the risk of SUDEP .<br>
+Initially created on a solder-less breadboard , this prototype can be scaled and integrated into a watch/ smart band like product .</p>
+            </div>
+          </details>
+          <details class="project">
+            <summary><h3>Self-Balancing Bot</h3></summary>
+            <div class="project-content">
+              <p class="eyebrow">Sep 2024–Feb 2025</p>
+              <p>As part of the E-Yantra Robotics Competition, I successfully built a self-balancing robot using the PID controller logic, integrating core concepts from mathematics and physics to achieve balance and stability. The robot was designed to maintain its upright position autonomously by continuously adjusting its motors based on sensor input, where the PID controller algorithm fine-tuned the system to minimize error in the robot's tilt angle. The implementation required in-depth understanding of dynamics, torque, and feedback systems. To validate the design, I used Python for simulation, allowing us to model the robot's behavior and refine the control algorithm before physical testing. This project highlighted the practical application of control theory and robotics, showcasing the fusion of theoretical knowledge with real-world engineering challenges.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="wrap split divided" id="clubs" aria-labelledby="clubs-heading">
+      <h2 id="clubs-heading">Societies and Clubs</h2>
+      <div class="entries">
+        <article class="entry">
+          <p class="eyebrow">Nov 2024–May 2026</p>
+          <h3>Techspace, GGSIPU</h3>
+          <p class="role">Executive</p>
+          <p>Organized tech events and ran online and in-person workshops in hardware, game development, and UI/UX for Winter BootCamp 2024 and 2025.</p>
+        </article>
+        <article class="entry">
+          <p class="eyebrow">Oct 2024–May 2026</p>
+          <h3>USICT Alumni Committee</h3>
+          <p class="role">Member</p>
+          <p>Connected with USICT alumni, organized on-campus alumni speaker sessions, and helped run the Grand Alumni Meet in 2024 and 2025.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap split divided" id="credentials" aria-labelledby="credentials-heading">
+      <h2 id="credentials-heading">Certificates</h2>
+      <div class="entries">
+        <article class="entry"><h3>IELTS Band 8.0</h3><p>IELTS Official · Nov 2026</p></article>
+        <article class="entry"><h3>Verilog for an FPGA Engineer with Xilinx Vivado Design Suite</h3><p>Udemy · Jul 2025</p></article>
+        <article class="entry"><h3>e-Yantra Robotics Competition (Level 3)</h3><p>e-Yantra, IIT Bombay · Mar 2025</p></article>
+        <article class="entry"><h3>Learning Complete PCB Design: From an Idea to a Product</h3><p>Udemy · Aug 2024</p></article>
+      </div>
+    </section>
+
+    <section class="about wrap split divided" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">Skills and Tools</h2>
+      <div>
+        <p><strong>PDKs and tools</strong> · GPDK045, GPDK090, SKY130, SCL 180 nm, Cadence Virtuoso, Spectre, ADE, Xschem, ngspice, and Silvaco TCAD (ATHENA and ATLAS).</p>
+        <p><strong>Skills</strong> · CMOS IC design, op-amp design, current mirror design, ADC/DAC design, CMOS logic design, and semiconductor process and device simulation.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap contact">
+      <div><h2>Get in touch</h2><p>Alay Singh Negi · Gurugram, India</p></div>
+      <ul class="contact-links"><li><a href="mailto:alaysnegiwork@gmail.com">Email</a></li><li><a href="https://linkedin.com/in/alay-singh-negi-5693b0298">LinkedIn</a></li><li><a href="https://github.com/Alay-S-N">GitHub</a></li></ul>
+    </div>
+  </footer>
+</body>
+</html>
