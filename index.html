@@ -113,10 +113,15 @@
           <details class="project" id="sram-bitcell">
             <summary><h3>1 V 6T SRAM Bitcell | SkyWater 130 nm CMOS</h3></summary>
             <div class="project-content">
-              <ul>
-                <li>Designed the bitcell in Xschem and verified read and write operation for both logic states at 1.0 V in pre-layout ngspice simulations.</li>
-                <li>Implemented the layout in Magic and verified 1.0 V read and write operation in post-layout simulations with extracted parasitics.</li>
-              </ul>
+              <p>A standalone, single-bit SRAM cell designed in Xschem, laid out in Magic, checked with Netgen, and simulated in ngspice using the SKY130A PDK. Pre-layout and post-layout simulations verified both logic states at 1.0 V. The post-layout simulations used extracted parasitic capacitances.</p>
+              <figure>
+                <img src="images/sram/Schematicxsch.jpg" alt="Xschem schematic of the six-transistor SRAM bitcell" loading="lazy" decoding="async">
+                <figcaption>6T SRAM bitcell schematic in Xschem</figcaption>
+              </figure>
+              <figure>
+                <img src="images/sram/layout.jpg" alt="Magic layout of the SRAM bitcell showing the wordline, bitlines, storage nodes, and supply rails" loading="lazy" decoding="async">
+                <figcaption>Physical layout in Magic</figcaption>
+              </figure>
             </div>
           </details>
           <details class="project">
